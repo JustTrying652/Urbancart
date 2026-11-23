@@ -1,0 +1,40 @@
+
+# Python virtual environments
+backend/new/
+backend/venv/
+backend/.venv/
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Django local database
+backend/db.sqlite3
+backend/db.sqlite3-journal
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Frontend dependencies
+frontend/node_modules/
+
+# Vite cache and build output
+frontend/dist/
+frontend/.vite/
+
+# Python testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+backend/shop/db.sqlite3
