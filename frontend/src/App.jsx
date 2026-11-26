@@ -10,6 +10,8 @@ import About from './pages/About';
 import Contact from './pages/Contact';
 import Services from './pages/Services';
 import 'bootstrap/dist/css/bootstrap.min.css';
+import Upload from './pages/Upload';
+import Payment from './pages/Payment'
 
 
 function App() {
@@ -21,6 +23,9 @@ function App() {
         <Link to="/about">About</Link>
         <Link to="/contact">Contact</Link>
         <Link to="/services">Services</Link>
+        <Link to="/upload">Upload Product</Link>
+        <Link to="/payment" className='btn btn-success'>Pay Now</Link>
+
       </nav>
 
       <Routes>
@@ -28,6 +33,8 @@ function App() {
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/services" element={<Services />} />
+        <Route path="/upload" element={<Upload/>} />
+        <Route path="/payment" element={<Payment/>} />
       </Routes>
       
     </div>
